@@ -226,6 +226,13 @@
   .grid > .card img.property-photo { width:100% !important; height:auto !important; min-height:0 !important; max-height:none !important; flex:0 0 auto !important; object-fit:contain !important; background:transparent !important; }
 }
 </style>
+<style id="fotos-ancho-completo-escritorio">
+/* Computadora: la plantilla llena el ancho de la tarjeta, completa y sin franjas.
+   min-height deja fuera a los celulares en horizontal. */
+@media (min-width:901px) and (min-height:500px) {
+  .grid > .card img.property-photo { height:auto !important; min-height:0 !important; max-height:none !important; flex:0 0 auto !important; }
+}
+</style>
 <style id="triomphe-lightbox-styles">
 .property-photo{cursor:zoom-in !important;transition:filter .18s ease,transform .18s ease}
 .property-photo:hover{filter:brightness(1.06)}
